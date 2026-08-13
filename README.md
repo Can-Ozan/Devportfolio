@@ -228,7 +228,7 @@ We welcome contributions to the Devportfolio project! If you have suggestions fo
 1.  **Fork the repository:** Click the "Fork" button at the top right of this page.
 2.  **Clone your forked repository:**
     ```bash
-    git clone https://github.com/YOUR_USERNAME/Devportfolio.git
+    git clone https://github.com/Can-Ozan/Devportfolio.git
     cd Devportfolio
     ```
 3.  **Create a new branch:**
